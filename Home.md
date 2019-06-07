@@ -1,6 +1,6 @@
 # You-Get Install Batch (Windows)
 
-A guide batch for [You-Get](https://github.com/soimort/you-get) installation and quickstart.
+A **onekey batch** for the configuration and quickstart of [You-Get](https://github.com/soimort/you-get).
 
 ## Getting Started
 
@@ -9,5 +9,6 @@ A guide batch for [You-Get](https://github.com/soimort/you-get) installation and
 
 ## Communication
 
-* [FAQ / 常见问题解答](https://github.com/LussacZheng/you-get_install_win/wiki/FAQ)
-* [Related article / 相关博客文章](http://blog.lussac.net/archives/121/)
+* [FAQ (embed version)](https://github.com/LussacZheng/you-get_install_win/wiki/FAQ)
+* [FAQ (full version)](https://github.com/LussacZheng/you-get_install_win/wiki/FAQ_full)
+* [Related article / 相关博客文章](https://blog.lussac.net/archives/121/)
