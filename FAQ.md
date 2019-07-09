@@ -34,7 +34,7 @@ This bug was fixed at `Tag v0.2.0` . See [Issue #2](https://github.com/LussacZhe
 
 ### Configure offline
 
-1. Save as [config_zh.bat](https://raw.githubusercontent.com/LussacZheng/you-get_install_win/master/config_zh.bat) 。
+1. Save as [config_en.bat](https://raw.githubusercontent.com/LussacZheng/you-get_install_win/master/config_en.bat) 。
 2. Create a new folder. Move `config_en.bat` into that folder.
 3. Run `config_en.bat`. Finish the `Initial Configuration of You-Get` and `Configure FFmpeg`. Delete the `init.log` in the folder `res`.
 4. Only keep `config.bat` and `res` folder. Delete other files.
