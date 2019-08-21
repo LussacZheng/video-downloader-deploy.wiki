@@ -1,14 +1,24 @@
-# You-Get Install Batch (Windows)
+# Video Downloaders One-Click Deployment Batch (Windows)
 
-A **onekey batch** for the configuration and quickstart of [You-Get](https://github.com/soimort/you-get).
+A One-Click batch for the deployment and quickstart of **[You-Get](https://github.com/soimort/you-get) , [Youtube-dl](https://github.com/ytdl-org/youtube-dl) , [Annie](https://github.com/iawia002/annie) , and [FFmpeg](https://ffmpeg.org)** .
 
 ## Getting Started
 
-* [README](https://github.com/LussacZheng/you-get_install_win#getting-started)
-* [中文说明](https://github.com/LussacZheng/you-get_install_win#使用方法)
+* [README](https://github.com/LussacZheng/video-downloader-deploy/blob/master/README_EN.md#getting-started)
+* [中文说明](https://github.com/LussacZheng/video-downloader-deploy#使用方法)
+
+
+## Frequently Asked Questions
+
+* [FAQ](FAQ.md)  
+  From `v1.0.0` to current version
+
+* [FAQ - embed version](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ/ec1394001049b94deccb2f694a3c2204fb6143ad)  
+  From `embed-v0.1.0` to `embed-v0.3.3`
+
+* [FAQ - full version](FAQ_full.md)  
+  From `v0.1.0` to `v0.2.1`
 
 ## Communication
 
-* [FAQ (embed version)](https://github.com/LussacZheng/you-get_install_win/wiki/FAQ)
-* [FAQ (full version)](https://github.com/LussacZheng/you-get_install_win/wiki/FAQ_full)
 * [Related article / 相关博客文章](https://blog.lussac.net/archives/121/)

@@ -1,33 +1,43 @@
-**FAQ of [embed](https://github.com/LussacZheng/you-get_install_win) version**
+**FAQ of [master](https://github.com/LussacZheng/video-downloader-deploy) branch**
 
 ---
 
 ## 常见问题解答
 
-### 为什么运行脚本后，命令行窗口一闪而过？
+### 下载过慢
 
-此Bug已于 `Tag v0.2.0` 修复，详见 [Issue #2](https://github.com/LussacZheng/you-get_install_win/issues/2)。
+配置 youtube-dl , annie 等时需要从 GitHub Releases 下载文件，对于国内网络，下载速度可能极其缓慢甚至无法下载。若某一文件无法下载或下载速度太慢，请：
+1. 关闭脚本运行窗口；
+2. 打开 `res\download\sources-*.txt` 并从中找到该文件对应的下载链接；
+3. 通过浏览器直接下载，或使用迅雷（等下载工具）下载，或科学上网后下载，或通过其他方法手动下载该文件；
+4. 将新下载完成的文件移动到 `res\download\` 目录下，覆盖之前未下载完成的文件；
+5. 重新运行脚本，继续配置流程。若有新的文件无法下载，重复步骤 1~5 。
 
 ### 离线配置
 
-1. 下载 [You-Get 一键配置脚本](https://github.com/LussacZheng/you-get_install_win/archive/master.zip)。
-2. 解压并运行 `config.bat`。完成 `初始配置 You-Get` 和 `配置 FFmpeg` 。
-3. 仅保留 `config.bat` 、 `res` 文件夹及 `res` 文件夹内容，删除其余文件和文件夹。  
-   (可选) 其他可以删除有: `res\init.log` , `res\.wget-hsts` , `res\download\7za.exe` , `res\download\sources-*.txt` , `res\scripts\RemoteVersion`
-4. 在其他PC上，通过 `config.bat` 和 `res` 文件夹可以进行离线配置。
+1. 下载 [一键配置脚本](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip) 。解压并运行 `Deploy.bat`。
+2. 完成 `初始配置` 和 `配置 FFmpeg` 。
+3. 仅保留 `Deploy.bat` 、 `res` 文件夹及 `res` 文件夹内容，删除其余文件和文件夹。  
+   (可选) 其他可以删除的有: `res\.wget-hsts` , `res\init.log` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\sources-*.txt` , `res\scripts\RemoteVersion` .
+4. 在其他PC上，通过 `Deploy.bat` 和 `res` 文件夹可以进行离线配置。
 
 ---
 
 ## FAQ
 
-### Why the console window just flashes and disappears when I run the batch?
+### Download speed too slow
 
-This bug was fixed at `Tag v0.2.0` . See [Issue #2](https://github.com/LussacZheng/you-get_install_win/issues/2).
+It is needed to download from GitHub Releases when deploying youtube-dl, annie, etc. When a file can not be downloaded or the download speed is too slow from GitHub Releases, please:
+1. Close the batch runtime window;
+2. Open `res\download\sources-*.txt` and find the corresponding download URL of that file;
+3. Download that file with browser directly, or through other ways manually;
+4. Move the file downloaded into the folder `res\download\`, overwrite the file that downloaded not completed;
+5. Re-run the batch, continue the deployment process. If there is a new file unable to be downloaded, repeat Step 1~5.
 
-### Configure offline
+### Deploy offline
 
-1. Download [You-Get onekey configure batch](https://github.com/LussacZheng/you-get_install_win/archive/master.zip).
-2. Unzip and run `config.bat`. Finish the `Initial Configuration of You-Get` and `Configure FFmpeg`.
-3. Only keep `config.bat` , `res` folder and the contents in `res` . Delete other files and folders.  
-   (Optional) Other files can be deleted: `res\init.log` , `res\.wget-hsts` , `res\download\7za.exe` , `res\download\sources-*.txt` , `res\scripts\RemoteVersion`
-4. On other PC, you can configure offline with `config.bat` and `res` folder.
+1. Download [One-Click Deployment Batch](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip) . Unzip and run `Deploy.bat` .
+2. Finish the `Initial Deployment` and `Deploy FFmpeg`.
+3. Only keep `Deploy.bat` , `res` folder and the contents in `res` . Delete other files and folders.  
+   (Optional) Other files can be deleted: `res\.wget-hsts` , `res\init.log` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\sources-*.txt` , `res\scripts\RemoteVersion` .
+4. On other PC, you can deploy offline with `Deploy.bat` and `res` folder.
