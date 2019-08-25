@@ -8,7 +8,7 @@
 
 配置 youtube-dl , annie 等时需要从 GitHub Releases 下载文件，对于国内网络，下载速度可能极其缓慢甚至无法下载。若某一文件无法下载或下载速度太慢，请：
 1. 关闭脚本运行窗口；
-2. 打开 `res\download\sources-*.txt` 并从中找到该文件对应的下载链接；
+2. 打开 `res\download\to-be-downloaded.txt` 并从中找到该文件对应的下载链接；
 3. 通过浏览器直接下载，或使用迅雷（等下载工具）下载，或科学上网后下载，或通过其他方法手动下载该文件；
 4. 将新下载完成的文件移动到 `res\download\` 目录下，覆盖之前未下载完成的文件；
 5. 重新运行脚本，继续配置流程。若有新的文件无法下载，重复步骤 1~5 。
@@ -29,7 +29,7 @@
 
 It is needed to download from GitHub Releases when deploying youtube-dl, annie, etc. When a file can not be downloaded or the download speed is too slow from GitHub Releases, please:
 1. Close the batch runtime window;
-2. Open `res\download\sources-*.txt` and find the corresponding download URL of that file;
+2. Open `res\download\to-be-downloaded.txt` and find the corresponding download URL of that file;
 3. Download that file with browser directly, or through other ways manually;
 4. Move the file downloaded into the folder `res\download\`, overwrite the file that downloaded not completed;
 5. Re-run the batch, continue the deployment process. If there is a new file unable to be downloaded, repeat Step 1~5.
