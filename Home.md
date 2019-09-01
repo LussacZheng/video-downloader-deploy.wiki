@@ -10,8 +10,8 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 
 ## Frequently Asked Questions
 
-* [FAQ](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ)  
-  From `v1.0.0` to current version
+* [**FAQ**](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ)  
+  Current Version ( since `v1.0.0` )
 
 * [FAQ - embed version](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ/ec1394001049b94deccb2f694a3c2204fb6143ad)  
   From `embed-v0.1.0` to `embed-v0.3.3`
