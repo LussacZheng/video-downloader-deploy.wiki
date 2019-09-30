@@ -18,7 +18,7 @@
 1. 下载 [一键配置脚本](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip) 。解压并运行 `Deploy.bat`。
 2. 完成 `初始配置` 和 `配置 FFmpeg` 。
 3. 仅保留 `Deploy.bat` 、 `res` 文件夹及 `res` 文件夹内容，删除其余文件和文件夹。  
-   (可选) 其他可以删除的有: `res\.wget-hsts` , `res\init.log` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\*.txt` , `res\scripts\RemoteVersion` .
+   (可选) 其他可以删除的有: `res\.wget-hsts` , `res\deploy.log` , `res\deploy.settings` , `res\wget.opt` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\*.txt` , `res\scripts\RemoteVersion` .
 4. 在其他PC上，通过 `Deploy.bat` 和 `res` 文件夹可以进行离线配置。
 
 ---
@@ -39,5 +39,5 @@ It is needed to download from GitHub Releases when deploying youtube-dl, annie, 
 1. Download [One-Click Deployment Batch](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip) . Unzip and run `Deploy.bat` .
 2. Finish the `Initial Deployment` and `Deploy FFmpeg`.
 3. Only keep `Deploy.bat` , `res` folder and the contents in `res` . Delete other files and folders.  
-   (Optional) Other files can be deleted: `res\.wget-hsts` , `res\init.log` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\*.txt` , `res\scripts\RemoteVersion` .
+   (Optional) Other files can be deleted: `res\.wget-hsts` , `res\deploy.log` , `res\deploy.settings` , `res\wget.opt` , `res\command` , `res\dev` , `res\download\.wget-hsts` , `res\download\7za.exe` , `res\download\get-pip.py` , `res\download\*.txt` , `res\scripts\RemoteVersion` .
 4. On other PC, you can deploy offline with `Deploy.bat` and `res` folder.

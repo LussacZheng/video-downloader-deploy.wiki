@@ -4,7 +4,7 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 
 ## Getting Started
 
-* [README](https://github.com/LussacZheng/video-downloader-deploy/blob/master/README_EN.md#getting-started)
+* [README](https://github.com/LussacZheng/video-downloader-deploy/blob/master/README_en.md#getting-started)
 * [中文说明](https://github.com/LussacZheng/video-downloader-deploy#使用方法)
 
 
