@@ -19,6 +19,10 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 * [FAQ - full version](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ_full)  
   From `v0.1.0` to `v0.2.1`
 
+## ChangeLog
+
+* [更新日志](https://blog.lussac.net/archives/150/)
+
 ## Communication
 
 * [Related article / 相关博客文章](https://blog.lussac.net/archives/121/)

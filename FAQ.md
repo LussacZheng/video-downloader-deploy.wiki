@@ -13,6 +13,14 @@
 4. 将新下载完成的文件移动到 `res\download\` 目录下，覆盖之前未下载完成的文件；
 5. 重新运行脚本，继续配置流程。若有新的文件无法下载，重复步骤 1~5 。
 
+### 更新此脚本
+
+本脚本会经常更新，增加新功能或修复 Bug ，并不定期地迭代版本号。
+
+1. 若通过运行 `Deploy.bat -> [5] 更新此脚本` 获得提示“此脚本可更新”，则可以访问 GitHub 项目主页，下载[最新的压缩包](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip)，解压并对应覆盖原脚本。
+2. 通常直接覆盖更新不会产生问题。但当 `Deploy.bat -> 高级设置` 中新增了可配置项时，会产生无法切换该项设置的问题。
+3. 因此建议：每次覆盖更新后，请通过 `高级设置` 或手动删除 `res\deploy.settings`。但这会导致所有的设置（ `wget参数设置` 除外）恢复至默认，还请重新逐一修改，由此造成的不便深感抱歉。
+
 ### 离线配置
 
 1. 下载 [一键配置脚本](https://github.com/LussacZheng/video-downloader-deploy/archive/master.zip) 。解压并运行 `Deploy.bat`。
