@@ -10,14 +10,19 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 
 ## Frequently Asked Questions
 
-* [**FAQ**](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ)  
+* [**FAQ**](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ) / 常见问题解答  
   Current Version ( since `v1.0.0` )
 
-* [FAQ - embed version](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ/ec1394001049b94deccb2f694a3c2204fb6143ad)  
+* [~~FAQ - embed version~~](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ/ec1394001049b94deccb2f694a3c2204fb6143ad)  
   From `embed-v0.1.0` to `embed-v0.3.3`
 
-* [FAQ - full version](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ_full)  
+* [~~FAQ - full version~~](https://github.com/LussacZheng/video-downloader-deploy/wiki/FAQ_full)  
   From `v0.1.0` to `v0.2.1`
+
+## Usage Guide
+
+* [Complete Usage Guide](https://github.com/LussacZheng/video-downloader-deploy/wiki/UsageGuide) / 完全使用指南
+* [Work with aria2](https://github.com/LussacZheng/video-downloader-deploy/wiki/Aria2) / 配合 aria2
 
 ## ChangeLog
 
@@ -25,4 +30,4 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 
 ## Communication
 
-* [Related article / 相关博客文章](https://blog.lussac.net/archives/121/)
+* [Related article](https://blog.lussac.net/archives/121/) / 相关博客文章
