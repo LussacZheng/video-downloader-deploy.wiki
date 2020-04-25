@@ -6,7 +6,7 @@
 
 本文将叙述如何搭配使用 [aria2](https://github.com/aria2/aria2) 和 [youtube-dl](https://github.com/ytdl-org/youtube-dl), [annie](https://github.com/iawia002/annie) 。
 
-即使你未在使用 [video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) ，仍能进行以下步骤。同时本文**假设你已经掌握 youtube-dl, annie 的[基本使用](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual.md)，只是从未配置或使用过 aria2** 。
+即使你未在使用 [video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) ，仍能进行以下步骤。同时本文**假设你已经掌握 youtube-dl, annie 的[基本使用](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual)，只是从未配置或使用过 aria2** 。
 
 ---
 
