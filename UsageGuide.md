@@ -7,7 +7,7 @@
 
 本文将尽可能全面地叙述 [video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) 的使用指南、注意事项、使用过程中可能遇到的各种问题。
 
-至于 you-get, youtube-dl, annie, ffmpeg 的使用，另见 [Quick Reference Manual / 速查手册](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual.md) 。
+至于 you-get, youtube-dl, annie, ffmpeg 的使用，另见 [Quick Reference Manual / 速查手册](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual) 。
 
 ---
 
