@@ -22,6 +22,7 @@ A One-Click batch for the deployment and quickstart of **[You-Get](https://githu
 ## Usage Guide
 
 * [Complete Usage Guide](https://github.com/LussacZheng/video-downloader-deploy/wiki/UsageGuide) / 完全使用指南
+* [Quick Reference Manual](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual.md) / 速查手册
 * [Work with aria2](https://github.com/LussacZheng/video-downloader-deploy/wiki/Aria2) / 配合 aria2
 
 ## ChangeLog

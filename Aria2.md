@@ -6,11 +6,11 @@
 
 本文将叙述如何搭配使用 [aria2](https://github.com/aria2/aria2) 和 [youtube-dl](https://github.com/ytdl-org/youtube-dl), [annie](https://github.com/iawia002/annie) 。
 
-即使你未在使用 [video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) ，仍能进行以下步骤。同时本文**假设你已经掌握 youtube-dl, annie 的基本使用，只是从未配置或使用过 aria2** 。
+即使你未在使用 [video-downloader-deploy](https://github.com/LussacZheng/video-downloader-deploy) ，仍能进行以下步骤。同时本文**假设你已经掌握 youtube-dl, annie 的[基本使用](https://github.com/LussacZheng/video-downloader-deploy/wiki/ToolsManual.md)，只是从未配置或使用过 aria2** 。
 
 ---
 
-## 以防万一
+## 写在前面
 
 以防万一，首先明确一下本文中符号的使用：
 
@@ -136,7 +136,7 @@ annie 提供专门的 `-aria2` 参数来调用 aria2c ，但需要提前开启 a
 $ annie -aria2 https://www.bilibili.com/video/av59988590/
 ```
 
-比起调用，用“委托”一词似乎更为准确，因为 annie 是解析出视频真实址后移交给 aria2 下载，需要通过 aria2 RPC 进行通信。因此下载过是完全根据 `aria2.conf` 或 aria2c 启动时的设置来运行的，比如**视频文件保存的路径取决于 aria2 的设置**而非 annie 的 `-o` 参数：
+比起调用，用“委托”一词似乎更为准确，因为 annie 是解析出视频真实址后移交给 aria2 下载，需要通过 aria2 RPC 进行通信。因此下载过程是完全根据 `aria2.conf` 或 aria2c 启动时的设置来运行的，比如**视频文件保存的路径取决于 aria2 的设置**而非 annie 的 `-o` 参数：
 
 ```cmd
 :: -o 参数无效
@@ -169,7 +169,7 @@ $ you-get -u https://www.bilibili.com/video/av59988590/
 
 ## 附录
 
-## FFmpeg 合并分段视频
+### FFmpeg 合并分段视频
 
 简要叙述一下 手动调用 FFmpeg 合并分段视频的方法：
 
