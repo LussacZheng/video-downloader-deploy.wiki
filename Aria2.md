@@ -1,6 +1,6 @@
 # Work with aria2
 
-> English translation is **NOT** provided temporarily.   
+> English translation is **NOT** provided temporarily.  
 > Because I don't know how many non-Chinese users there are who do need these documentation. Submit an issue if necessary.  
 > Before that, please translate by yourself.
 

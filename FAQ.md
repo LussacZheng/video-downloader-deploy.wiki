@@ -11,9 +11,8 @@
 1. 关闭脚本运行窗口；
 2. 打开 `res\download\to-be-downloaded.txt` 并从中找到该文件对应的下载链接；
 3. 通过浏览器直接下载，或通过 [网盘](https://www.lanzous.com/b926232/) (如有密码则为 **lussac** ) 下载，或使用迅雷（等下载工具）下载，或科学上网后下载，或通过其他方法手动下载该文件；
-4. 将新下载完成的文件移动到 根目录（与 `Deploy.bat` 同一目录）下 即可；
-5. 若有 `usr\` 文件夹则先将其删除。
-6. 重新运行脚本，继续配置流程。若有新的文件无法下载，重复步骤 1~5 。
+4. 将新下载完成的文件移动到根目录（与 `Deploy.bat` 同一目录）下；
+5. 若有 `usr\` 文件夹则先将其删除。重新运行 `Deploy.bat` ，继续配置流程。若有新的文件无法下载，重复步骤 1~5 。
 
 ### 离线配置
 
@@ -40,8 +39,8 @@ It is needed to download from GitHub Releases when deploying youtube-dl, annie, 
 1. Close the batch runtime window;
 2. Open `res\download\to-be-downloaded.txt` and find the corresponding download URL of that file;
 3. Download that file with browser directly, or through other ways manually;
-4. Move the newly downloaded file into the root directory (the same directory as `Deploy.bat`);
-5. Re-run the batch, continue the deployment process. If there is a new file unable to be downloaded, repeat Step 1~5.
+4. Move the newly downloaded file into the root directory (the same directory as `Deploy.bat` );
+5. Delete the `usr\` folder if it exists. Re-run the `Deploy.bat` , continue the deployment process. If there is a new file unable to be downloaded, repeat Step 1~5.
 
 ### Deploy offline
 
